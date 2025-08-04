@@ -21,17 +21,7 @@ Nmap (Network Mapper) is an open-source tool for network exploration and securit
   - nmap-libdnet version 1.18.0
 - *Available nsock engines*: iocp, poll, select
 
-## Scanning Example
-### Syntax
-```bash
-nmap -sS <target_ip> -oN <output_file>
 
-## command Explanation
-1. -sS: This option enables a TCP SYN scan, which is fast and stealthy.
-
-2. <target_ip>: Replace with the target IP address (e.g., 192.168.231.223).
-
-3. -oN <output_file>: This option allows you to save the scan results to a file in normal format.
 
 ## Output Interpretation
 PORT: The port number that was scanned.
@@ -42,9 +32,6 @@ SERVICE: The service running on the open port.
 
 ## API Reference
 
-
-
-
 | Port | State     | Service               |
 | :-------- | :------- | :------------------------- |
 | 135/tcp | open | msrpc |
@@ -54,6 +41,16 @@ SERVICE: The service running on the open port.
 |3306/tcp| open|  mysql|
 |7070/tcp| open|  realserver|
 
+## command Explanation
+1. -sS: This option enables a TCP SYN scan, which is fast and stealthy.
 
+2. <target_ip>: Replace with the target IP address (e.g., 192.168.231.223).
+
+3. -oN <output_file>: This option allows you to save the scan results to a file in normal format.
+
+## Scanning Example
+### Syntax
+```bash
+nmap -sS <target_ip> -oN <output_file>
 
 
